@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: MyPackage
+Version: 0.1.0
+Summary: A sample Python package
+Home-page: http://github.com/<username>/<package-name>
+Author: <Your Name>
+Author-email:  <Your Email> 
+License: MIT
+Requires-Dist: numpy
